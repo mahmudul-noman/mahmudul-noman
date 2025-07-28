@@ -4,7 +4,7 @@
 ---
 
 ## 🧑‍💻 About Me  
-I'm a **Frontend Software Engineer** with over **2 years of experience** crafting responsive, high-performance web applications. My toolkit includes **JavaScript**, **ReactJS**, **NextJS**, and **AngularJS**, with a strong focus on building user-centric interfaces and integrating APIs seamlessly.
+I'm a **Frontend Software Engineer** with over **2 years of experience** crafting responsive, high-performance web applications. My toolkit includes **JavaScript**, **TypeScript**, **ReactJS**, **NextJS**, and **AngularJS**, with a strong focus on building user-centric interfaces and integrating APIs seamlessly.
 
 Currently, I’m working at **Tizaraa**, where I contribute to:
 
