@@ -3,13 +3,18 @@
 
 ---
 
-## 🧑‍💻 About Me  
-I'm a **Frontend Software Engineer** with over **2 years of experience** crafting responsive, high-performance web applications. My toolkit includes **JavaScript**, **TypeScript**, **ReactJS**, **NextJS**, and **AngularJS**, with a strong focus on building user-centric interfaces and integrating APIs seamlessly.
+## 🧑‍💻 About Me
+I'm a **Frontend Software Engineer** with over **2 years of experience** crafting responsive, high-performance web applications. My toolkit includes **JavaScript**, **TypeScript**, **ReactJS**, **NextJS**, and **AngularJS**, with a strong focus on building user-centric interfaces and seamless API integrations.
 
-Currently, I’m working at **Tizaraa**, where I contribute to:
+### 💼 Current Work
+**Tizaraa**  
+- 🛒 **Multivendor eCommerce Platform**  
+- 🧾 **ERP System** (Daiki Axis)  
 
-- 🛒 A **Multivendor eCommerce Platform** (Tizaraa)  
-- 🧾 An **ERP System** (Daiki Axis)
+### 💼 Previous Work
+**Data Grid**  
+- 👥 **Employee Management System**  
+- 🌱 **Land Consultancy Application**
 
 🎓 I hold a **B.Sc. in Computer Science & Engineering** from the **World University of Bangladesh**.
 
