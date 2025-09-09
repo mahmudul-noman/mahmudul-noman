@@ -8,13 +8,13 @@ I'm a **Frontend Software Engineer** with over **2 years of experience** craftin
 
 ### 💼 Current Work
 **Tizaraa**  
-- 🛒 **Multivendor eCommerce Platform**  
+- 🛒 **Multivendor eCommerce Platform** (Tizaraa)
 - 🧾 **ERP System** (Daiki Axis)  
 
 ### 💼 Previous Work
 **Data Grid**  
-- 👥 **Employee Management System**  
-- 🌱 **Land Consultancy Application**
+- 👥 **Employee Management System**  (RDMIS)
+- 🌱 **Land Consultancy Application** (Jomibaba)
 
 🎓 I hold a **B.Sc. in Computer Science & Engineering** from the **World University of Bangladesh**.
 
