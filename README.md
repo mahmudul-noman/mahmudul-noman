@@ -4,19 +4,14 @@
 ---
 
 ## 🧑‍💻 About Me
-I'm a **Frontend Software Engineer** with over **2 years of experience** crafting responsive, high-performance web applications. My toolkit includes **JavaScript**, **TypeScript**, **ReactJS**, **NextJS**, and **AngularJS**, with a strong focus on building user-centric interfaces and seamless API integrations.
+I am a Frontend Developer skilled in building responsive, pixel-perfect web applications. Proficient in JavaScript, Angular, NextJS, and ReactJS, I specialize in integrating APIs to create dynamic and user-centric interfaces.
 
-### 💼 Current Work
-**Tizaraa**  
-- 🛒 **Multivendor eCommerce Platform** (Tizaraa)
-- 🧾 **ERP System** (Daiki Axis)  
+Currently, I work at Tizaraa, a software company. I contribute to their multivendor eCommerce platform named Tizaraa, as well as their ERP software called Daiki Axis.
 
-### 💼 Previous Work
-**Data Grid**  
-- 👥 **Employee Management System**  (RDMIS)
-- 🌱 **Land Consultancy Application** (Jomibaba)
+I hold a B.Sc. in Computer Science & Engineering from the World University of Bangladesh. Throughout my academic career, I participated in numerous projects and competitions, which helped me enhance my problem-solving and collaboration skills. I am passionate about continuous learning and staying updated with emerging technologies.
 
-🎓 I hold a **B.Sc. in Computer Science & Engineering** from the **World University of Bangladesh**.
+𝗘-𝗺𝗮𝗶𝗹:
+𝗺𝗵𝗻𝗼𝗺𝗮𝗻𝟳𝟱@𝗴𝗺𝗮𝗶𝗹.𝗰𝗼𝗺
 
 ---
 
