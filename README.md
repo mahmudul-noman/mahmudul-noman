@@ -10,7 +10,14 @@
 
 Software Engineer at **Tizaraa IT** with about 3 years of experience building large-scale business web applications, including a multi-module ERP used by **~600 users across 6+ countries**. I care about scalable software architecture and clean, maintainable code, and I plan to deepen this through graduate study in Software Engineering.
 
----
+**Open to:** Full-time Software Engineering roles (on-site or remote) · Master's study and research in Software Engineering, Computer Science, AI & ML, and Data Science
+
+<br>
+
+<details>
+<summary><img height="42" src="https://img.shields.io/badge/%E2%96%B6_View_Full_Profile-Experience_%C2%B7_Projects_%C2%B7_Education_%C2%B7_Skills-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="View Full Profile" /></summary>
+
+<br>
 
 ## Experience
 
@@ -113,27 +120,38 @@ Student teams run measured campus projects (baseline → action → follow-up �
 
 ---
 
-## Academic Project
-
-### 🎓 Secure E-Learning System with Real-time Face Recognition
-*BSc final project & paper · World University of Bangladesh · 2023*
-
-An e-learning system that verifies the student's face in real time during online exams to prevent cheating and identity fraud. Built through requirement analysis, design, implementation and testing, and evaluated for accuracy, speed and user experience.
-
-**Tech:** Python · Django · YOLOv5 · PyTorch · OpenCV · NumPy · SQLite · JavaScript · React.js
-**Paper:** [Read here](https://shorturl.at/ss5a2)
-
----
-
-## Education
+## 🎓 Education & Research
 
 **BSc in Computer Science & Engineering** — World University of Bangladesh · 2023
+**Final project & paper:** Secure E-Learning System with Real-time Face Recognition · [Read paper](https://shorturl.at/ss5a2)
 
-Relevant courses: Software Engineering · System Analysis & Design · Data Structures · OOP · Database Management Systems · Data Warehouse & Data Mining · Web Technologies · Cyber Security
+<details>
+<summary><img src="https://img.shields.io/badge/View_Details-Project,_Courses_%26_Interests-8B5CF6?style=for-the-badge&labelColor=5B21B6" alt="View Details" /></summary>
+
+<br>
+
+**Final project:** An e-learning system that verifies the student's face in real time during online exams to prevent cheating and identity fraud. Built through requirement analysis, design, implementation and testing, and evaluated for accuracy, speed and user experience.
+**Tech:** Python · Django · YOLOv5 · PyTorch · OpenCV · NumPy · SQLite · JavaScript · React.js
+
+**Relevant courses:** Software Engineering · System Analysis & Design · Data Structures · OOP · Database Management Systems · Data Warehouse & Data Mining · Web Technologies · Cyber Security
+
+**Research & academic interests:**
+- **Software Architecture**: scalable, modular and maintainable system design
+- **Artificial Intelligence & Machine Learning**: applied computer vision and ML in real systems
+- **Data Science & Analytics**: turning operational data into insight
+
+</details>
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
+
+**Core:** React.js · Next.js · TypeScript · Laravel (PHP) · Node.js · Python · MySQL · PostgreSQL · Docker
+
+<details>
+<summary><img src="https://img.shields.io/badge/View_All-Skills_%26_Tools-0EA5E9?style=for-the-badge&labelColor=075985" alt="View All Skills" /></summary>
+
+<br>
 
 | Area | Technologies |
 |---|---|
@@ -145,20 +163,9 @@ Relevant courses: Software Engineering · System Analysis & Design · Data Struc
 | **Tools** | Git, GitHub, Postman, Swagger, Figma, Jira |
 | **Practices** | RESTful APIs, RBAC, scalable architecture, testing & debugging, performance optimization, secure coding |
 
----
+</details>
 
-## Research & Academic Interests
-
-- **Software Architecture**: scalable, modular and maintainable system design
-- **Artificial Intelligence & Machine Learning**: applied computer vision and ML in real systems
-- **Data Science & Analytics**: turning operational data into insight
-
----
-
-## Open To
-
-- Full-time Software Engineering roles (on-site or remote)
-- Master's study and research in **Software Engineering**, **Computer Science**, **Artificial Intelligence & Machine Learning**, and **Data Science**
+</details>
 
 ---
 
