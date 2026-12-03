@@ -15,7 +15,7 @@ Software Engineer at **Tizaraa IT** with about 3 years of experience building la
 <br>
 
 <details>
-<summary><img height="42" src="https://img.shields.io/badge/%E2%96%B6_View_Full_Profile-Experience_%C2%B7_Projects_%C2%B7_Education_%C2%B7_Skills-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="View Full Profile" /></summary>
+<summary><picture><img height="42" src="https://img.shields.io/badge/%E2%96%B6_View_Full_Profile-Experience_%C2%B7_Projects_%C2%B7_Education_%C2%B7_Skills-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="View Full Profile" /></picture></summary>
 
 <br>
 
@@ -43,7 +43,7 @@ One central web system that runs the daily business of a multinational company, 
 **Tech:** JavaScript · TypeScript · React.js · Next.js · PHP · Laravel · **Live:** [johkasou-erp.com](https://johkasou-erp.com)
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_Details-Modules_%26_Contribution-1F6FEB?style=for-the-badge&labelColor=0D419D" alt="View Details" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_Details-Modules_%26_Contribution-1F6FEB?style=for-the-badge&labelColor=0D419D" alt="View Details" /></picture></summary>
 
 <br>
 
@@ -70,7 +70,7 @@ An online marketplace with **8,000+ products** from many sellers, plus Alibaba p
 **Tech:** JavaScript · TypeScript · React.js · Next.js · PHP · Laravel · Alibaba OTC API · **Live:** [tizaraa.com](https://www.tizaraa.com)
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-F97316?style=for-the-badge&labelColor=9A3412" alt="View Details" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-F97316?style=for-the-badge&labelColor=9A3412" alt="View Details" /></picture></summary>
 
 <br>
 
@@ -91,7 +91,7 @@ A system to plan, track and control road and building construction projects from
 **Tech:** JavaScript · React.js · Node.js · Leaflet (maps) · **Live:** [construction.tizaraa.shop](https://construction.tizaraa.shop)
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-EAB308?style=for-the-badge&labelColor=854D0E" alt="View Details" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-EAB308?style=for-the-badge&labelColor=854D0E" alt="View Details" /></picture></summary>
 
 <br>
 
@@ -108,7 +108,7 @@ A bilingual (Bengali / English) platform for a national network of student envir
 **Tech:** Node.js · Next.js · **Live:** [Leaf Alliance (test deployment)](https://leafsociety-client-l6iht3-a7b855-145-223-88-141.sslip.io/)
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-22C55E?style=for-the-badge&labelColor=166534" alt="View Details" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-22C55E?style=for-the-badge&labelColor=166534" alt="View Details" /></picture></summary>
 
 <br>
 
@@ -126,7 +126,7 @@ Student teams run measured campus projects (baseline → action → follow-up �
 **Final project & paper:** Secure E-Learning System with Real-time Face Recognition · [Read paper](https://shorturl.at/ss5a2)
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_Details-Project,_Courses_%26_Interests-8B5CF6?style=for-the-badge&labelColor=5B21B6" alt="View Details" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_Details-Project,_Courses_%26_Interests-8B5CF6?style=for-the-badge&labelColor=5B21B6" alt="View Details" /></picture></summary>
 
 <br>
 
@@ -149,7 +149,7 @@ Student teams run measured campus projects (baseline → action → follow-up �
 **Core:** React.js · Next.js · TypeScript · Laravel (PHP) · Node.js · Python · MySQL · PostgreSQL · Docker
 
 <details>
-<summary><img src="https://img.shields.io/badge/View_All-Skills_%26_Tools-0EA5E9?style=for-the-badge&labelColor=075985" alt="View All Skills" /></summary>
+<summary><picture><img src="https://img.shields.io/badge/View_All-Skills_%26_Tools-0EA5E9?style=for-the-badge&labelColor=075985" alt="View All Skills" /></picture></summary>
 
 <br>
 
