@@ -1,53 +1,165 @@
-# 👋 Hi, I'm Mahmudul Hasan Noman  
-### 🚀 Frontend Software Engineer
+# Mahmudul Hasan
+
+**Software Engineer**
+
+📍 Dhaka, Bangladesh · ✉️ [mhnoman75@gmail.com](mailto:mhnoman75@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mahmudul-noman) · [GitHub](https://github.com/mahmudul-noman)
 
 ---
 
-## 🧑‍💻 About Me
-I am a Frontend Developer skilled in building responsive, pixel-perfect web applications. Proficient in JavaScript, Angular, NextJS, and ReactJS, I specialize in integrating APIs to create dynamic and user-centric interfaces.
+## About Me
 
-Currently, I work at Tizaraa, a software company. I contribute to their multivendor eCommerce platform named Tizaraa, as well as their ERP software called Daiki Axis.
-
-I hold a B.Sc. in Computer Science & Engineering from the World University of Bangladesh. Throughout my academic career, I participated in numerous projects and competitions, which helped me enhance my problem-solving and collaboration skills. I am passionate about continuous learning and staying updated with emerging technologies.
-
-𝗘-𝗺𝗮𝗶𝗹:
-𝗺𝗵𝗻𝗼𝗺𝗮𝗻𝟳𝟱@𝗴𝗺𝗮𝗶𝗹.𝗰𝗼𝗺
+Software Engineer at **Tizaraa IT** with about 3 years of experience building large-scale business web applications, including a multi-module ERP used by **~600 users across 6+ countries**. I care about scalable software architecture and clean, maintainable code, and I plan to deepen this through graduate study in Software Engineering.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Experience
 
-**Languages & Frameworks:**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![AngularJS](https://img.shields.io/badge/AngularJS-DD0031?style=flat&logo=angularjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![NgRx](https://img.shields.io/badge/NgRx-C82D78?style=flat&logo=ngrx&logoColor=white)
+**Software Engineer — Tizaraa IT**, Dhaka, Bangladesh
+*Full-time · December 2023 – Present*
 
-**UI Libraries & Styling:**  
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=flat&logo=material-ui&logoColor=white)
-![ShadCN](https://img.shields.io/badge/ShadCN-000000?style=flat&logo=vercel&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-
-**Others:**  
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+- Lead the frontend team and mentor junior developers through code reviews and technical guidance
+- Design, build and maintain large business applications: an ERP system, a multivendor e-commerce platform, a construction management system and a national education platform
+- Connect user interfaces with backend services through RESTful APIs; develop backend features in Laravel (PHP) and Node.js
+- Work across the full SDLC, with a focus on testing, debugging and performance optimization
+- Helped set up secure coding practices and application-level data security standards
 
 ---
 
-## 📊 GitHub Stats
+## Professional Projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahmudul-noman&theme=tokyonight&hide_border=true&layout=compact)
+> These are client projects, so the source code is private. Live links are provided. Click **View Details** under a project to expand it.
+
+### 🏢 Johkasou ERP — Business Management System
+*Client: Daiki Axis World (Japan-based multinational) · Role: Software Engineer (Frontend & Backend) · Ongoing*
+
+One central web system that runs the daily business of a multinational company, used by **~600 active users in 6+ countries**.
+**Tech:** JavaScript · TypeScript · React.js · Next.js · PHP · Laravel · **Live:** [johkasou-erp.com](https://johkasou-erp.com)
+
+<details>
+<summary><img src="https://img.shields.io/badge/View_Details-Modules_%26_Contribution-1F6FEB?style=for-the-badge&labelColor=0D419D" alt="View Details" /></summary>
+
+<br>
+
+The head office and all regional offices (Japan, India, Sri Lanka, Indonesia, Bangladesh, Myanmar and others) work in the same system.
+
+| Module | What it does |
+|---|---|
+| **Maintenance** | Projects, tasks, schedules, inventory usage and maintenance reports |
+| **CRM** | Customers, quotations, agreements, billing and approvals |
+| **Approval Process** | Multi-level approval for travel, general expenses, salary advances and requisitions |
+| **Quality Control** | Factory goods registration, QR codes, assembly and final inspection, reports and shipping |
+| **Sales & Marketing** | Leads, campaigns and sales reports |
+| **Monthly Budget** *(in development)* | Department-wise monthly budget planning and tracking |
+| **Inventory** *(preview)* | Items, warehouses, stock, transfers, purchasing and production |
+
+**My contribution:** Lead frontend development across all modules as the system keeps growing, integrate every module with the backend through RESTful APIs, and develop backend features in Laravel.
+
+</details>
+
+### 🛒 Tizaraa — Multivendor E-commerce Platform
+*Client: Unissol Group · Tizaraa IT · Role: Software Engineer (Frontend & Backend)*
+
+An online marketplace with **8,000+ products** from many sellers, plus Alibaba product sourcing and a Corporate Shop module.
+**Tech:** JavaScript · TypeScript · React.js · Next.js · PHP · Laravel · Alibaba OTC API · **Live:** [tizaraa.com](https://www.tizaraa.com)
+
+<details>
+<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-F97316?style=for-the-badge&labelColor=9A3412" alt="View Details" /></summary>
+
+<br>
+
+Products are also sourced from Alibaba through the Alibaba OTC API. The **Corporate Shop** module is an employee purchase portal where employees buy products using the credits their company gives them.
+
+**My contribution:**
+- Built the complete purchase flow from "Add to Cart" to "Order Submission"
+- Integrated the Alibaba OTC API for external product sourcing
+- Built the Corporate Shop management module (frontend and backend)
+- Developed the backend features behind these flows
+
+</details>
+
+### 🚧 Construction Management System — Road Construction Tracker
+*Client: Unissol Group · Tizaraa IT · Role: Software Engineer*
+
+A system to plan, track and control road and building construction projects from tender to final stage, with a live site map.
+**Tech:** JavaScript · React.js · Node.js · Leaflet (maps) · **Live:** [construction.tizaraa.shop](https://construction.tizaraa.shop)
+
+<details>
+<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-EAB308?style=for-the-badge&labelColor=854D0E" alt="View Details" /></summary>
+
+<br>
+
+Covers work planning, quality tests and drawing approvals, store and materials, contractors and labor, daily/monthly reports, user roles and an audit log.
+
+**My contribution:** Developed complex features across the system, worked on the Node.js backend, and integrated it with the UI through RESTful APIs.
+
+</details>
+
+### 🌱 Leaf Alliance — LEAF Society Platform
+*Client: Unissol Group · Tizaraa IT · Role: Software Engineer*
+
+A bilingual (Bengali / English) platform for a national network of student environment chapters in Bangladesh.
+**Tech:** Node.js · Next.js · **Live:** [Leaf Alliance (test deployment)](https://leafsociety-client-l6iht3-a7b855-145-223-88-141.sslip.io/)
+
+<details>
+<summary><img src="https://img.shields.io/badge/View_Details-Features_%26_Contribution-22C55E?style=for-the-badge&labelColor=166534" alt="View Details" /></summary>
+
+<br>
+
+Student teams run measured campus projects (baseline → action → follow-up → handover), with coordinator verification, badges and built-in child safety (guardian consent, activity approval, private concern reporting).
+
+**My contribution:** Developed complex features across the platform, worked on the Node.js backend, and integrated it with the UI through RESTful APIs.
+
+</details>
 
 ---
 
-## 📬 Get In Touch  
+## Academic Project
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmudul-noman/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://facebook.com/Engr.MHNoman)
-[![Email](https://img.shields.io/badge/Email-mhnoman75@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mhnoman75@gmail.com)
+### 🎓 Secure E-Learning System with Real-time Face Recognition
+*BSc final project & paper · World University of Bangladesh · 2023*
+
+An e-learning system that verifies the student's face in real time during online exams to prevent cheating and identity fraud. Built through requirement analysis, design, implementation and testing, and evaluated for accuracy, speed and user experience.
+
+**Tech:** Python · Django · YOLOv5 · PyTorch · OpenCV · NumPy · SQLite · JavaScript · React.js
+**Paper:** [Read here](https://shorturl.at/ss5a2)
 
 ---
 
-✨ *Always learning. Always building. Let’s connect!*
+## Education
+
+**BSc in Computer Science & Engineering** — World University of Bangladesh · 2023
+
+Relevant courses: Software Engineering · System Analysis & Design · Data Structures · OOP · Database Management Systems · Data Warehouse & Data Mining · Web Technologies · Cyber Security
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Frontend** | React.js, Next.js, JavaScript, TypeScript, Redux, React Query |
+| **Backend** | Laravel (PHP), Node.js, Express, Python, Django |
+| **Databases** | MySQL, PostgreSQL, MongoDB, SQLite |
+| **AI / ML & Data** | PyTorch, YOLOv5, OpenCV, NumPy, Pandas, Matplotlib, Jupyter, LLM APIs |
+| **DevOps & Deployment** | Docker, Linux / VPS, Nginx, PM2, CI/CD (GitHub Actions), Vercel |
+| **Tools** | Git, GitHub, Postman, Swagger, Figma, Jira |
+| **Practices** | RESTful APIs, RBAC, scalable architecture, testing & debugging, performance optimization, secure coding |
+
+---
+
+## Research & Academic Interests
+
+- **Software Architecture**: scalable, modular and maintainable system design
+- **Artificial Intelligence & Machine Learning**: applied computer vision and ML in real systems
+- **Data Science & Analytics**: turning operational data into insight
+
+---
+
+## Open To
+
+- Full-time Software Engineering roles (on-site or remote)
+- Master's study and research in **Software Engineering**, **Computer Science**, **Artificial Intelligence & Machine Learning**, and **Data Science**
+
+---
+
+<sub>Thanks for visiting — feel free to reach out at mhnoman75@gmail.com</sub>
